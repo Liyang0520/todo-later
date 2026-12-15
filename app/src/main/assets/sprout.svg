@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" fill="none">
+<ellipse cx="88" cy="100" rx="62" ry="6" fill="#DFE8D8"/>
+<path d="M56 98Q35 86 30 68Q55 73 56 98M132 95Q133 71 156 67Q153 83 132 95" fill="#A7C6A4"/>
+<path d="M49 96Q45 74 19 83Q30 98 49 96M127 98Q146 81 163 91Q156 100 127 98" fill="#76A783"/>
+<rect x="44" y="31" width="79" height="66" rx="10" transform="rotate(-10 44 31)" fill="#428065"/>
+<g transform="rotate(6 94 64)">
+<rect x="59" y="27" width="72" height="71" rx="9" fill="#D8DFC5" stroke="#C4D4BB"/>
+<rect x="59" y="22" width="72" height="71" rx="9" fill="#FFFDF3" stroke="#B3C5A9"/>
+<path d="M59 34Q59 22 69 22H121Q131 22 131 34V40H59Z" fill="#F5BB60"/>
+<path d="M73 17V29M88 17V29M103 17V29M118 17V29" stroke="#355E48" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M80 65L90 74L111 52" stroke="#3B795E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M32 31Q33 41 42 42Q33 43 32 53Q31 43 22 42Q31 41 32 31M148 30Q148 38 155 38Q148 39 148 47Q147 39 140 38Q147 38 148 30" fill="#EDAA47"/>
+<path d="M145 90Q155 81 150 76Q144 75 145 81Q137 77 138 84Z" fill="#ED9960"/>
+</svg>

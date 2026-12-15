@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>小满清单</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <main id="content" tabindex="-1"></main>
+  <nav id="dock" aria-label="主导航">
+    <button data-act="list" aria-label="清单"><i data-icon="list"></i>清单</button>
+    <button data-act="add" aria-label="添加任务"><i data-icon="plus"></i></button>
+    <button data-act="calendar" aria-label="日历"><i data-icon="calendar"></i>日历</button>
+  </nav>
+</div>
+<div id="shade" hidden>
+  <div id="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+    <div class="handle"></div>
+    <div id="editor" hidden>
+      <div class="panel-head">
+        <h2 id="editHeading">新增待办</h2>
+        <button data-act="close" data-icon="close" class="dismiss" aria-label="关闭编辑器"></button>
+      </div>
+      <div class="fields">
+        <textarea id="title" maxlength="240" rows="1" enterkeyhint="enter" aria-label="任务名称" placeholder="有什么事要记下来？"></textarea>
+        <textarea id="note" hidden rows="3" maxlength="10000" aria-label="备注" placeholder="补充一点细节…" spellcheck="false"></textarea>
+      </div>
+      <div id="meta"></div>
+      <div class="toolbar">
+        <button data-act="editStar" data-icon="star" aria-label="设为重要"></button>
+        <button data-act="note" aria-label="备注"><i data-icon="note"></i><span>备注</span></button>
+        <button data-act="trash" data-icon="bin" aria-label="删除任务"></button>
+        <button data-act="save" class="primary">添加</button>
+      </div>
+    </div>
+    <section id="popup" hidden></section>
+  </div>
+</div>
+<div id="toast" hidden><span id="notice" role="status"></span><button data-act="undo">撤销</button></div>
+<script src="dates.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
